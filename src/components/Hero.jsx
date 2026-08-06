@@ -3,13 +3,13 @@ import profile from "../assets/images/profile.png";
 
 function Hero() {
   return (
-    <section className="hero">
+    <section className="hero" id="home">
 
       <div className="hero-left">
 
         <p className="subtitle">
-          Web Developer & Creative Media Learner
-        </p>
+  BCA Student | Full Stack Development Journey
+</p>
 
         <h1>
           Hi, I'm <span>Suresh</span>
@@ -30,9 +30,9 @@ function Hero() {
 </p>
 
         <div className="hero-buttons">
-          <button className="primary-btn">
-            View Projects
-          </button>
+          <a href="#projects" className="primary-btn">
+  View Projects
+</a>
 
           <button className="secondary-btn">
             Download Resume
