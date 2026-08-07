@@ -5,6 +5,7 @@ import {
   FaDatabase,
   FaTools,
   FaPalette,
+  FaWrench,
 } from "react-icons/fa";
 
 const skillGroups = [
@@ -12,38 +13,60 @@ const skillGroups = [
     title: "Programming",
     icon: FaCode,
     skills: [
-      { name: "Python", level: "Comfortable with basics" },
+      { name: "Python", level: "Basic / actively improving" },
       { name: "Java", level: "Learning fundamentals" },
-      { name: "JavaScript", level: "Learning & using in projects" },
+      { name: "JavaScript", level: "Basic / using in projects" },
+      { name: "C", level: "Basic" },
     ],
   },
+
   {
     title: "Web Development",
     icon: FaLaptopCode,
     skills: [
-      { name: "HTML", level: "Practical working knowledge" },
+      { name: "HTML5", level: "Practical working knowledge" },
       { name: "CSS", level: "Practical working knowledge" },
       { name: "React", level: "Currently learning" },
       { name: "Vite", level: "Using in projects" },
+      { name: "Flask", level: "Learning through MyTube" },
+      { name: "Fetch API", level: "Used in MyTube" },
     ],
   },
+
   {
-    title: "Database & Backend",
+    title: "Database",
     icon: FaDatabase,
     skills: [
-      { name: "MySQL", level: "Learning through projects" },
+      { name: "SQL", level: "Basic" },
+      { name: "MySQL", level: "Learning / practicing" },
+      { name: "DBMS", level: "Academic knowledge" },
     ],
   },
+
   {
-    title: "Tools",
+    title: "Tools & Development",
     icon: FaTools,
     skills: [
       { name: "Git", level: "Actively using" },
       { name: "GitHub", level: "Actively using" },
-      { name: "VS Code", level: "Daily driver" },
-      { name: "Android Studio", level: "Learning through MyTube" },
+      { name: "VS Code", level: "Regularly using" },
+      { name: "Android Studio", level: "Learning through projects" },
+      { name: "XML", level: "Basic Android development" },
     ],
   },
+
+  {
+    title: "Technical Skills",
+    icon: FaWrench,
+    skills: [
+      { name: "Technical Troubleshooting", level: "Practical experience" },
+      { name: "Hardware Diagnostics", level: "Practical experience" },
+      { name: "Electronics Repair", level: "Practical experience" },
+      { name: "PCB Soldering", level: "Practical experience" },
+      { name: "Mobile Repair", level: "Practical experience" },
+    ],
+  },
+
   {
     title: "Creative (Hobby)",
     icon: FaPalette,
@@ -60,12 +83,16 @@ function Skills() {
     <section className="skills" id="skills">
       <div className="section-title">
         <h2>Skills</h2>
-        <p>Honest overview of what I know and what I am currently learning.</p>
+        <p>
+          An honest overview of my current technical skills and learning
+          journey.
+        </p>
       </div>
 
       <div className="skills-grid">
         {skillGroups.map((group) => {
           const Icon = group.icon;
+
           return (
             <div className="skill-card" key={group.title}>
               <div className="skill-card-header">
@@ -87,8 +114,9 @@ function Skills() {
       </div>
 
       <p className="skills-note">
-        These labels describe my current level honestly. No fake percentages —
-        I share exactly where I am and what I am working on next.
+        My skills are continuously developing through coursework, self-learning,
+        and practical projects. The labels reflect my current level rather than
+        artificial percentage scores.
       </p>
     </section>
   );

@@ -15,7 +15,7 @@ function Hero() {
           Hi, I'm <span>Suresh</span>
         </h1>
 
-       <h2>
+<h2>
   Aspiring Full Stack Developer
 </h2>
 

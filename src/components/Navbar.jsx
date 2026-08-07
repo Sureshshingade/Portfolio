@@ -3,7 +3,6 @@ import "../styles/Navbar.css";
 function Navbar() {
   return (
     <header className="navbar">
-
       <div className="logo">
         Suresh<span>.</span>
       </div>
@@ -17,7 +16,6 @@ function Navbar() {
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
-
     </header>
   );
 }
