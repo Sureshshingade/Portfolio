@@ -1,0 +1,81 @@
+.journey {
+  padding: 120px 100px;
+  background: #0f172a;
+  color: white;
+}
+
+.timeline {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 30px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(59, 130, 246, 0.3);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 20px 0;
+  padding-left: 30px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -30px;
+  top: 28px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #3b82f6;
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.6);
+}
+
+.timeline-period {
+  display: inline-block;
+  background: #1e293b;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  color: #3b82f6;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.timeline-item h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.timeline-item.current,
+.timeline-item.future {
+  background: #111827;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 14px;
+  margin-top: 20px;
+  margin-left: 30px;
+  padding: 25px 30px;
+}
+
+.timeline-item.current .timeline-dot,
+.timeline-item.future .timeline-dot {
+  left: -31px;
+}
+
+.timeline-item.future .timeline-dot {
+  background: #22c55e;
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.6);
+}

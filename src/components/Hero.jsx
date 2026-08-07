@@ -34,9 +34,13 @@ function Hero() {
   View Projects
 </a>
 
-          <button className="secondary-btn">
-            Download Resume
-          </button>
+          <a
+  href="/clSuresh_Shingade_Resume.docx"
+  download
+  className="secondary-btn"
+>
+  Download Resume
+</a>
         </div>
 
       </div>
