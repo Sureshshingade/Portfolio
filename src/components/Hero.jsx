@@ -35,7 +35,7 @@ function Hero() {
 </a>
 
           <a
-  href="/clSuresh_Shingade_Resume.docx"
+  href="/resume_sureshbs.docx"
   download
   className="secondary-btn"
 >
