@@ -5,54 +5,82 @@ function Hero() {
   return (
     <section className="hero" id="home">
 
-      <div className="hero-left">
+      <div className="hero-top">
+        <span>PORTFOLIO / 2026</span>
+        <span>PUNE, INDIA</span>
+      </div>
 
-        <p className="subtitle">
-  BCA Student | Full Stack Development Journey
-</p>
+      <div className="hero-main">
 
-        <h1>
-          Hi, I'm <span>Suresh</span>
-        </h1>
+        <div className="hero-content">
 
-<h2>
-  Aspiring Full Stack Developer
-</h2>
+          <p className="hero-eyebrow">
+            BCA STUDENT · FULL STACK DEVELOPER
+          </p>
 
-        <p className="description">
-  I'm a BCA student focused on becoming a
-  <strong> Java & Python Full Stack Developer</strong>.
-  I'm building real-world projects while strengthening my
-  programming and problem-solving skills.
-  Creative editing with
-  <strong> Photoshop, Premiere Pro, and After Effects</strong>
-  is one of my hobbies.
-</p>
+          <h1>
+            <span className="hero-title-solid">SURESH</span>
+            <span className="hero-title-outline">SHINGADE</span>
+          </h1>
 
-        <div className="hero-buttons">
-          <a href="#projects" className="primary-btn">
-  View Projects
-</a>
+          <div className="hero-bottom">
 
-          <a
-  href="/resume_sureshbs.docx"
-  download
-  className="secondary-btn"
->
-  Download Resume
-</a>
+            <p className="hero-description">
+              I build web and software experiences with
+              <strong> Java, Python, React and SQL.</strong>
+              Currently learning, building and turning ideas into real projects.
+            </p>
+
+            <div className="hero-actions">
+              <a href="#projects" className="hero-link primary-link">
+                <span>Explore my work</span>
+                <span className="arrow">↗</span>
+              </a>
+
+              <a
+                href="/resume_sureshbs.docx"
+                download
+                className="hero-link secondary-link"
+              >
+                <span>Resume</span>
+                <span className="arrow">↓</span>
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+
+        <div className="hero-visual">
+
+          <div className="image-frame">
+
+            <div className="image-label">
+              <span>01</span>
+              <span>DEVELOPER</span>
+            </div>
+
+            <img src={profile} alt="Suresh" />
+
+            <div className="image-caption">
+              <span>BUILD</span>
+              <span>CREATE</span>
+              <span>LEARN</span>
+            </div>
+
+          </div>
+
+          <div className="hero-orbit">
+            SCROLL TO EXPLORE ↓
+          </div>
+
         </div>
 
       </div>
 
-      <div className="hero-right">
-
-        <div className="image-circle">
-
-          <img src={profile} alt="Suresh" />
-
-        </div>
-
+      <div className="hero-footer">
+        <span>JAVA × PYTHON × REACT</span>
+        <span>SCROLL ↓</span>
       </div>
 
     </section>

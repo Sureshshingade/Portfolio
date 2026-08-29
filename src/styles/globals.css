@@ -1,14 +1,28 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html{
-    scroll-behavior:smooth;
+html {
+  scroll-behavior: smooth;
 }
 
-body{
-    font-family:Inter,Arial,sans-serif;
-    background:#0f172a;
+body {
+  font-family: Inter, Arial, sans-serif;
+
+  background: #0f172a;
+
+  color: #f8fafc;
+
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #3b82f6;
+  color: white;
+}
+
+a {
+  color: inherit;
 }
