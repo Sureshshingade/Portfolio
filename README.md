@@ -1,33 +1,45 @@
-# React + Vite
+# Suresh Shingade — Systems Blueprint
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive portfolio built with React, Vite, Framer Motion and Three.js. The site presents software projects, engineering experience, technical skills, education and contact information.
 
-Currently, two official plugins are available:
+## Local development
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Use Node.js 22 or later.
 
-## React Compiler
+```sh
+npm ci
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Validation
 
-## Expanding the ESLint configuration
+```sh
+npm run lint
+node --test tests/*.test.js
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The production build is generated in `dist/`.
 
-# Personal Portfolio
+## GitHub Pages
 
-A modern personal portfolio built using:
+The workflow in `.github/workflows/deploy.yml` validates and deploys the site on pushes to `main`. It can also be run manually from the Actions tab.
 
-- React
-- Vite
-- JavaScript
-- HTML5
-- CSS3
+For the first deployment, select **GitHub Actions** as the publishing source under **Settings → Pages → Build and deployment**. The workflow uses the Pages base path automatically. The deployment URL appears in the workflow's deployment summary.
 
-## Features
+## Vercel
 
-- Responsive design
-- Modern UI
-- Component-based architecture
-- Fast development with Vite
+The project also supports Vercel with the Vite preset, `npm run build` as the build command and `dist` as the output directory. No backend or environment variables are required.
+
+## Project structure
+
+- `src/portfolio/content.js` contains portfolio content and navigation.
+- `src/portfolio/BlueprintSections.jsx` renders the main sections.
+- `src/portfolio/NightSky.jsx` and `OrbitalScene.jsx` provide the animated background and 3D scene.
+- `src/portfolio/sound.js` manages the supplied background track, volume, mute and UI sounds.
+- `public/audio/portfolio-ambient.mp3` is the background track.
+- `public/resume12.docx` is the downloadable resume.
+- `src/assets/projects/` contains project images.
+
+Launch the portfolio to enable audio and visual playback. The header controls manage playback and volume. Use Ctrl+K, Cmd+K or / to open the command palette.

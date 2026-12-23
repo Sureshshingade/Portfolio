@@ -27,7 +27,7 @@ function Hero() {
 
             <p className="hero-description">
               I build web and software experiences with
-              <strong> Java, Python, React and SQL.</strong>
+              <strong> Python, React , FastApi and SQL.</strong>
               Currently learning, building and turning ideas into real projects.
             </p>
 
